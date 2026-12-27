@@ -331,7 +331,7 @@
             </div>
             <div class="hero-badge" style="animation-delay: 0.5s;">
                 <i class="fas fa-trophy"></i>
-                unitaryHACK 2026 &mdash; NVIDIA CUDA-Q &amp; QuEST PRs merged | IETF 127 Hackathon &mdash; PQC certificates provider merged; a reported issue fixed upstream (#366) | PQC Alliance readiness tracker &mdash; 3 rows and a known-issue follow-up merged (#71) | PKI Consortium CBOM regulation catalogue &mdash; CNSA&nbsp;2.0 FAQ v2.2 update, two Japanese instruments and the UK NCSC timelines merged (#97, #110, #127) | ZLint &mdash; <code>-includeSources RFC6960</code> fix merged (#1138) | Lattigo &mdash; credited security report (v6.3.0) | IETF RFC 9973 &mdash; editorial erratum verified (Errata ID 9407) | Yale Peaked Hackathon 2026 #13/549 | QPoland 2025 QML Runner-Up | Q-volution 3rd Place
+                unitaryHACK 2026 &mdash; NVIDIA CUDA-Q &amp; QuEST PRs merged | IETF 127 Hackathon &mdash; PQC certificates provider merged; a reported issue fixed upstream (#366) | PQC Alliance readiness tracker &mdash; 3 rows and a known-issue follow-up merged (#71) | PKI Consortium CBOM regulation catalogue &mdash; CNSA&nbsp;2.0 FAQ v2.2 update, two Japanese instruments and the UK NCSC timelines merged (#97, #110, #127) | ZLint &mdash; fix for its RFC 6960 lints merged (#1138) | Lattigo &mdash; second, independent reporter of two sampler flaws (v6.3.0) | IETF RFC 9973 &mdash; editorial erratum verified (Errata ID 9407) | Yale Peaked Hackathon 2026 #13/549 | QPoland 2025 QML Runner-Up | Q-volution 3rd Place
             </div>
             <h1>Independent Quantum Research Engineer</h1>
             <p class="hero-subtitle">Post-Quantum Crypto (PQC/QKD) · QML &amp; Tensor Networks · crypto-agile, quantum-safe PoCs &amp; tools · IBM Qiskit Advocate</p>
@@ -353,8 +353,8 @@
                     <div class="stat-label">QML Algorithms</div>
                 </div>
                 <div class="stat">
-                    <div class="stat-value">6</div>
-                    <div class="stat-label">Major Projects</div>
+                    <div class="stat-value">13</div>
+                    <div class="stat-label">Projects</div>
                 </div>
                 <div class="stat">
                     <div class="stat-value">96GB</div>
@@ -371,7 +371,7 @@
     <section id="skills">
         <div class="section-header">
             <h2>Technical Skills</h2>
-            <p>Comprehensive expertise across quantum computing, cryptography, and machine learning</p>
+            <p>Quantum computing, cryptography and machine learning</p>
         </div>
         <div class="skills-grid fade-in">
             <div class="skill-card">
@@ -453,7 +453,7 @@
     <section id="projects">
         <div class="section-header">
             <h2>Featured Projects</h2>
-            <p>Cutting-edge quantum computing projects with real-world applications</p>
+            <p>What each project did, with its results and their limits</p>
         </div>
         <div class="projects-grid">
             <div class="project-card fade-in">
@@ -505,10 +505,10 @@
                         A browser-runnable quantum-safe orchestration layer chaining QKD &rarr; QSMPC &rarr; QHE/FHE &rarr; privacy-preserving AI on a PQC-first hybrid, across 6 use cases. The public demo runs entirely client-side (zero server compute); QKD, QSDC and the QHE comparison are simulated, and the MPC and FHE are classical.
                     </p>
                     <ul class="project-highlights">
-                        <li>6 use cases: finance AML (PSI), healthcare FL, genomics, telecom QML-IDS, satellite free-space QKD + QSDC test and DeFi lending (added November 2026)</li>
+                        <li>6 use cases: finance AML (PSI), healthcare FL, genomics, telecom intrusion detection (classical in the browser), satellite free-space QKD + QSDC test and DeFi lending (added November 2026)</li>
                         <li>Crypto-agility registry &mdash; KEM, signature, key source and the simulated QKD protocol swap at run time; FHE and MPC are fixed in the browser demo</li>
                         <li>Agentic LLM over a quantum-safe MCP channel; ML-DSA-signed SHAP explanations</li>
-                        <li>116 tests passing as of Jun 2026 (the suite has since grown; see the repository for the current count); the full local deployment (not the browser demo) uses permissively licensed TenSEAL / OpenFHE / HEonGPU + MPyC; every claim tied to a primary source</li>
+                        <li>The full local deployment (not the browser demo) uses permissively licensed TenSEAL / OpenFHE / HEonGPU + MPyC</li>
                     </ul>
                     <div class="project-metric">
                         <i class="fas fa-medal"></i>
@@ -537,7 +537,7 @@
                     <ul class="project-highlights">
                         <li><strong>Merged (PR #342, PR #350, PR #353, PR #361):</strong> the provider, the verification of two more producers&rsquo; R5 zips, and a pkilint column for all R5 certificates in the automated results</li>
                         <li>The test files pass the project&rsquo;s OpenSSL CI script, and <code>openssl verify -x509_strict</code> and pkilint 0.13.4 (run locally) report no errors or warnings</li>
-                        <li>At the 14 Nov 2026 master, across the other producers&rsquo; 22 R5 zips (19 with these algorithms): 752 rows, 748 agreeing with the other verifiers&rsquo; majority; each of the 2 differences and 2 ties has its reason in the logs</li>
+                        <li>At master <code>5faa15b</code> (15 Nov 2026), all 752 of its rows that another verifier also reports agree with the majority; a day earlier it was 748, before two of the other checkers were extended</li>
                     </ul>
                     <div class="project-metric">
                         <i class="fas fa-code-branch"></i>
@@ -561,13 +561,13 @@
                         <span class="tech-badge">Blackwell sm_120</span>
                     </div>
                     <p class="project-description">
-                        Upstream contributions to two of the most widely used quantum simulation stacks &mdash; NVIDIA's CUDA-Q compiler and the QuEST simulator. Three PRs reviewed by maintainers and merged; two of them closed unitaryHACK bounty issues (#2242 and #749) for $200 total. The third, PR #4751, is a follow-up refactor rather than a bounty.
+                        Upstream contributions to NVIDIA's CUDA-Q compiler and the QuEST simulator. Three PRs reviewed by maintainers and merged; two of them closed unitaryHACK bounty issues (#2242 and #749) for $200 total. The third, PR #4751, is a follow-up refactor rather than a bounty.
                     </p>
                     <ul class="project-highlights">
                         <li><strong>CUDA-Q (PR #4693 &rarr; issue #2242):</strong> recursive Quantum Shannon Decomposition extending the unitary-synthesis pass from 1-qubit (ZYZ) and 2-qubit (KAK) to 3&ndash;5-qubit custom unitaries (incl. 4q cccx / 5q c4x)</li>
                         <li><strong>CUDA-Q follow-up (PR #4751):</strong> re-drove the pass on MLIR dialect conversion (ConversionTarget + applyPartialConversion + OpConversionPattern) &mdash; emitted circuit unchanged, all FileCheck/CircuitCheck tests passing</li>
                         <li><strong>QuEST (PR #783 &rarr; issue #749):</strong> profiled the Thrust GPU backend with Nsight and removed the per-call host&rarr;device qubit-list allocation (bitmask reformulation + List64-by-value) &mdash; <strong>cudaMalloc/cudaFree &minus;66%, cudaMemcpyAsync &minus;67%, projector 1.79&ndash;4.25&times; faster across N=4&ndash;20</strong></li>
-                        <li>Validated on real hardware (RTX PRO 6000 Blackwell, CUDA 13.0, sm_120) &mdash; 57,146 upstream assertions passing across CPU / CPU+OpenMP / GPU / GPU+OpenMP builds</li>
+                        <li>Validated on real hardware (RTX PRO 6000 Blackwell, CUDA 13.0, sm_120) &mdash; 57,146 assertions in the 8 upstream test cases for the changed operations pass across CPU / CPU+OpenMP / GPU / GPU+OpenMP builds</li>
                     </ul>
                     <div class="project-metric">
                         <i class="fas fa-code-branch"></i>
@@ -597,7 +597,7 @@
                         <li><strong>Protocol Lab:</strong> trusted-node key relay simulated in the browser over five networks described in four journal papers and a preprint. Each tick plays back in order, so a key can be watched crossing each hop under that hop&rsquo;s pad and appearing in the clear only at the node that relays it. Reported values and model values are kept apart, each with its source.</li>
                         <li><strong>QKD protocols compared:</strong> one idealised round of BB84, BBM92 or MDI-QKD at a time, with asymptotic key-rate curves from the cited papers&rsquo; formulas &mdash; a model, not a measurement, not a finite-key bound and not a ranking of protocols or products.</li>
                         <li><strong>Post-quantum PKI, TLS and OpenPGP labs:</strong> certificate chains with ML-DSA or RFC 10073&rsquo;s composites, a TLS 1.3 handshake over RFC 10024&rsquo;s hybrids, an enterprise CA (revocation lists, CMP with ML-KEM, ACME, a PKCS#11 3.2 token model, Merkle Tree Certificates) and OpenPGP with RFC 9980, simulated in the browser. They reproduce the standards&rsquo; own examples, and in CI independent implementations (OpenSSL, Bouncy Castle, Go, Pebble, lego, Kryoptic, the PLANTS demo) check what they make.</li>
-                        <li><strong>Measured before and after an upstream pull request:</strong> PPK rotation failures on the strongSwan lane before and after arnika PR #51 (another contributor&rsquo;s change, merged on 20 November 2026), with the numbers published on the pull request on 12 October 2026. The testbed now pins arnika&rsquo;s main branch after that merge.</li>
+                        <li><strong>Measured before and after an upstream pull request:</strong> PPK rotation failures on the strongSwan lane before and after arnika PR #51 (another contributor&rsquo;s change, merged on 20 November 2026), with the numbers published on the pull request on 12 October 2026. The testbed now pins arnika v2.0.0, which includes it.</li>
                     </ul>
                     <div class="project-metric">
                         <i class="fas fa-flask"></i>
@@ -620,15 +620,15 @@
                         <span class="tech-badge">EuroQCI / QCI-CAT</span>
                     </div>
                     <p class="project-description">
-                        Three merged fixes in arnika, the QKD key-control daemon developed under the EU's EuroQCI programme (QCI-CAT, DIGITAL-2021-QCI-01 no. 101091642). Two were fail-open defects &mdash; the tunnel came up and carried traffic while the post-quantum protection was silently absent &mdash; and the third was a follow-up the maintainer asked for at review. The upstream README now carries a Live Demo section and an acknowledgement crediting the testbed.
+                        Three merged fixes in arnika, a QKD key-control daemon first developed in the EU project QCI-CAT (DIGITAL-2021-QCI-01 no. 101091642) and maintained by XBC Digital since 2026. One was a fail-open defect &mdash; the tunnel came up and carried traffic while the post-quantum protection was silently absent. One left the two ends with different keys after an error of the key-management server. The third was a follow-up the maintainer asked for at review. The upstream README now carries a Live Demo section and an acknowledgement crediting the testbed.
                     </p>
                     <ul class="project-highlights">
                         <li><strong>Why it is a security bug, not a cosmetic one:</strong> on a node with two neighbours no QKD-derived preshared key was installed &mdash; and because WireGuard works perfectly well without one, the tunnel still came up and passed traffic. The post-quantum protection was gone; nothing else was. <code>InvalidateTunnel</code>, the compromise-response path, calls the same function, so it does not fail closed either.</li>
                         <li><strong>The part worth sharing:</strong> pings kept succeeding in both states. Connectivity says nothing about whether the key landed. Counting PSK installs is what separates them &mdash; 0 installs / 2 lookup errors before, 4 installs / 0 errors after, toggling only the extra-peer setting.</li>
                         <li><strong>Merged upstream</strong> (PR #42, 24 Aug 2026): maintainer review read &quot;this fixes a real bug in the peer-lookup logic&quot;; seven CI checks passed, including an integration test under Containerlab.</li>
-                        <li><strong>A second defect, in the KMS reader (PR #44, merged 2 Sep 2026):</strong> the HTTP response body was closed inside the retry loop and read after it. When the key-management server answered non-200 with no transport error, <code>err</code> stayed <code>nil</code> and <code>io.ReadAll</code> ran on a body already closed &mdash; silently desynchronising the preshared key.</li>
+                        <li><strong>A second defect, in the KMS reader (PR #44, merged 2 Sep 2026):</strong> the HTTP response body was closed inside the retry loop and read after it. When the key-management server answered non-200 with no transport error, <code>err</code> stayed <code>nil</code> and <code>io.ReadAll</code> ran on a body already closed. The two ends then held different keys, and IKEv2 re-authentication failed.</li>
                         <li><strong>The maintainer's review asked for a follow-up</strong> &mdash; keep the observed status code, status code only and never the body, and not the request path because <code>dec_keys</code> carries the key ID in its query string. I took it rather than leaving it to him: <strong>PR #49, opened and merged the same afternoon, about three hours apart.</strong></li>
-                        <li><strong>The upstream README now credits the testbed</strong> &mdash; &quot;Special thanks to Amon Koike for building, hosting and maintaining a live demo page&hellip;, extensive testing of Arnika against real WireGuard and strongSwan deployments, and his collaboration on the Arnika project&quot; &mdash; at the same level as the QCI-CAT programme and AIT Austrian Institute of Technology. <strong>The maintainer wrote and merged that himself; I had not asked for it.</strong></li>
+                        <li><strong>The upstream README now credits the testbed</strong> &mdash; &quot;Special thanks to Amon Koike for building, hosting and maintaining a live demo page&hellip;, extensive testing of Arnika against real WireGuard and strongSwan deployments, and his collaboration on the Arnika project&quot;.</li>
                         <li>Surfaced while building a three-node trusted-node chain on my own testbed &mdash; the exact topology QCI-CAT's stated goal of &quot;long-distance QKD with secured trusted nodes&quot; requires, since a trusted node has two neighbours by definition.</li>
                     </ul>
                     <div class="project-metric">
@@ -677,20 +677,19 @@
                         <span class="tech-badge">Perceval</span>
                         <span class="tech-badge">Quandela Cloud</span>
                         <span class="tech-badge">PennyLane</span>
-                        <span class="tech-badge">Photonic QPU</span>
+                        <span class="tech-badge">Photonic noise models</span>
                     </div>
                     <p class="project-description">
-                        Novel Residual Quantum Reservoir Computing (QRC) architecture for swaption pricing on Quandela's photonic quantum platform. Benchmarked across 4 quantum architectures and 3 noise models.
+                        A residual quantum reservoir computing (QRC) architecture for swaption pricing with Quandela's photonic tools. Compared across 4 quantum architectures and 3 noise models, all simulated: the processors were not available when the runs were made.
                     </p>
                     <ul class="project-highlights">
-                        <li>Residual QRC beat classical baseline (RMSE 0.0432 vs 0.0437)</li>
-                        <li>Test RMSE 0.0089, R&sup2;=0.992 on AMF regulatory data (Belenos QPU noise model)</li>
-                        <li>QRC avoids barren plateaus (VQC RMSE 0.19 vs QRC 0.043)</li>
-                        <li>QPU noise resilience: Ascella &amp; Belenos noise models</li>
+                        <li>Validation RMSE 0.0432, against 0.0437 for linear regression</li>
+                        <li>On the six test rows, RMSE 0.0089 and R&sup2; 0.992 (Belenos noise model); linear regression gives 0.0088 and 0.992, so there is no advantage there</li>
+                        <li>Noise models of the Ascella and Belenos processors, with parameters read from Quandela's API</li>
                     </ul>
                     <div class="project-metric">
                         <i class="fas fa-medal"></i>
-                        R&sup2; = 0.992 | Girls In Quantum 3rd Place
+                        3rd place | simulated
                     </div>
                 </div>
             </div>
@@ -704,18 +703,16 @@
                     <div class="project-tech">
                         <span class="tech-badge">NIST FIPS 203/204/205</span>
                         <span class="tech-badge">liboqs</span>
-                        <span class="tech-badge">FHE (OpenFHE/TenSEAL)</span>
+                        <span class="tech-badge">CKKS (DESILO FHE)</span>
                         <span class="tech-badge">FastAPI</span>
                         <span class="tech-badge">K8s</span>
                     </div>
                     <p class="project-description">
-                        Enterprise platform integrating Post-Quantum Cryptography with Fully Homomorphic Encryption for quantum-safe, privacy-preserving ML inference.
+                        An archived research prototype (December 2026) that puts post-quantum cryptography and homomorphic encryption behind one API. It is not for production use; its README lists the known defects.
                     </p>
                     <ul class="project-highlights">
-                        <li>ML-KEM-768, ML-DSA-65, SLH-DSA implementation</li>
-                        <li>Hybrid key exchange (X25519 + ML-KEM)</li>
+                        <li>ML-KEM, ML-DSA and SLH-DSA through liboqs</li>
                         <li>Chebyshev polynomial activation functions</li>
-                        <li>Healthcare, Financial, Blockchain, IoT demos</li>
                     </ul>
                 </div>
             </div>
@@ -732,17 +729,13 @@
                         <span class="tech-badge">CelesTrak</span>
                     </div>
                     <p class="project-description">
-                        Quantum K-means clustering for mega LEO satellite constellation analysis using SWAP Test distance calculation.
+                        Quantum K-means clustering (QAOA-based) of large LEO satellite constellations, compared with classical K-means.
                     </p>
                     <ul class="project-highlights">
                         <li>Starlink, OneWeb, Planet analysis</li>
                         <li>GPU-accelerated classical comparison</li>
                         <li>Multi-metric cluster evaluation</li>
                     </ul>
-                    <div class="project-metric">
-                        <i class="fas fa-rocket"></i>
-                        89.8% Routing Time Reduction
-                    </div>
                 </div>
             </div>
             <div class="project-card fade-in">
@@ -758,17 +751,17 @@
                         <span class="tech-badge">Trotterized QC</span>
                     </div>
                     <p class="project-description">
-                        Novel ego-graph quantum walk (Ego-QW) method using Trotterized quantum circuits for molecular property prediction, addressing near-term device scalability.
+                        An ego-graph quantum walk (Ego-QW) kernel from Trotterized circuits for molecular classification. Work of a team of four, on a simulator.
                     </p>
                     <ul class="project-highlights">
-                        <li>96.5% accuracy on AIDS, 87.7% on MUTAG datasets</li>
+                        <li>Ego-QW against the better of two classical kernels: 87.7% and 78.7% on MUTAG, 96.5% and 96.0% on AIDS; the classical kernels are better on NCI1</li>
                         <li>Benchmarked vs classical SP &amp; WL kernels on 5 datasets</li>
                         <li>Nested 5-fold cross-validation (SVM hyperparameters)</li>
-                        <li>Academic-quality research report delivered</li>
+                        <li>The team's other kernel, a full-graph quantum walk, reached 99.5% on AIDS</li>
                     </ul>
                     <div class="project-metric">
                         <i class="fas fa-medal"></i>
-                        96.5% Accuracy | QPoland Runner-Up
+                        QPoland Runner-Up | simulated
                     </div>
                 </div>
             </div>
@@ -809,11 +802,11 @@
                         <span class="tech-badge">IBM Quantum</span>
                     </div>
                     <p class="project-description">
-                        Comprehensive benchmark implementing and comparing 6 major QML algorithms across CPU, GPU, and QPU backends.
+                        Six quantum machine learning algorithms on CPU and GPU simulators; VQC and QSVM also ran on IBM hardware, with reduced settings.
                     </p>
                     <ul class="project-highlights">
                         <li>VQC, QSVM, QNN, QCNN, QRNN, QGAN</li>
-                        <li>Aer, cuQuantum GPU, IBM hardware tests</li>
+                        <li>Aer, cuQuantum on a GPU, and IBM hardware for two of the six</li>
                         <li>Automated performance visualization</li>
                     </ul>
                     <div class="project-metric">
@@ -905,14 +898,14 @@
                 <div class="cert-icon gold"><i class="fas fa-code-branch"></i></div>
                 <div class="cert-info">
                     <h4>arnika (EU EuroQCI / QCI-CAT) &mdash; 3 PRs Merged &amp; Acknowledged</h4>
-                    <p>Two fail-open security fixes and a maintainer-requested follow-up merged into upstream main; credited by name in the project README alongside QCI-CAT and AIT (Aug&ndash;Sep 2026); invited by the maintainers to the arnika-project GitHub organization (Aug 2026)</p>
+                    <p>A fail-open fix, a fix for a key mismatch after a key-server error, and a maintainer-requested follow-up merged into upstream main; credited by name in the project README (Aug&ndash;Sep 2026); invited by the maintainers to the arnika-project GitHub organization (Aug 2026)</p>
                 </div>
             </div>
             <div class="cert-card">
                 <div class="cert-icon gold"><i class="fas fa-code-branch"></i></div>
                 <div class="cert-info">
                     <h4>IETF 127 Hackathon &mdash; PQC Certificates Provider Merged</h4>
-                    <p>Remote, my first IETF Hackathon (Nov 2026) &middot; JavaScript R5 verifier and 54 test files merged into the PQC certificates project (PRs #342, #350, #353, #361) &middot; at the 14 Nov master, 748 of 752 cross-check rows agree with the other verifiers&rsquo; majority</p>
+                    <p>Remote, my first IETF Hackathon (Nov 2026) &middot; JavaScript R5 verifier and 54 test files merged into the PQC certificates project (PRs #342, #350, #353, #361) &middot; at master 5faa15b (15 Nov), all 752 rows that another verifier also reports agree with the majority</p>
                 </div>
             </div>
             <div class="cert-card">
@@ -933,7 +926,7 @@
                 <div class="cert-icon gold"><i class="fab fa-ibm"></i></div>
                 <div class="cert-info">
                     <h4>Qiskit Global Summer School 2026 &mdash; Mentor</h4>
-                    <p>IBM Quantum &middot; Development Week 2 mentor, Jul 2026 (validated Labs 0, 3 &amp; 4 and mentored participants on the day) &middot; badge &ldquo;Qiskit Global Summer School 2026 &ndash; Quantum Excellence&rdquo;</p>
+                    <p>IBM Quantum &middot; Development Week 2 mentor, Jul 2026 (validated Labs 0, 3 &amp; 4 and mentored participants on the day) &middot; also completed the labs (badge &ldquo;Quantum Excellence&rdquo;)</p>
                 </div>
             </div>
             <div class="cert-card">
@@ -988,28 +981,28 @@
             <div class="cert-card">
                 <div class="cert-icon"><i class="fab fa-ibm"></i></div>
                 <div class="cert-info">
-                    <h4>IBM Quantum (Coursera)</h4>
+                    <h4>IBM Quantum Learning</h4>
                     <p>Fundamentals of Quantum Algorithms (2026)</p>
                 </div>
             </div>
             <div class="cert-card">
                 <div class="cert-icon"><i class="fab fa-ibm"></i></div>
                 <div class="cert-info">
-                    <h4>IBM Quantum (Coursera)</h4>
+                    <h4>IBM Quantum Learning</h4>
                     <p>Practical Intro to Quantum-Safe Cryptography (2026)</p>
                 </div>
             </div>
             <div class="cert-card">
                 <div class="cert-icon"><i class="fab fa-ibm"></i></div>
                 <div class="cert-info">
-                    <h4>IBM Quantum (Coursera)</h4>
+                    <h4>IBM Quantum Learning</h4>
                     <p>General Formulation of Quantum Information (2026)</p>
                 </div>
             </div>
             <div class="cert-card">
                 <div class="cert-icon"><i class="fab fa-ibm"></i></div>
                 <div class="cert-info">
-                    <h4>IBM Quantum (Coursera)</h4>
+                    <h4>IBM Quantum Learning</h4>
                     <p>Foundations of Quantum Error Correction (2026)</p>
                 </div>
             </div>
